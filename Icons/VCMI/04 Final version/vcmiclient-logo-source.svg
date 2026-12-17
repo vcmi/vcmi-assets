@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Editable high-resolution VCMI logo source.
+
+  The repaired shield is kept as a separate high-resolution raster source,
+  while the VCMI wordmark remains vector-based for future adjustments.
+  Keep all three source files in this directory when editing the logo.
+-->
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="2048"
+     height="2048"
+     viewBox="0 0 2048 2048">
+  <title>VCMI logo source</title>
+  <image x="0"
+         y="0"
+         width="2048"
+         height="2048"
+         preserveAspectRatio="xMidYMid meet"
+         xlink:href="vcmiclient-shield.2048x2048.png"/>
+  <image x="0"
+         y="0"
+         width="2048"
+         height="2048"
+         preserveAspectRatio="xMidYMid meet"
+         xlink:href="vcmiclient-wordmark.svg"/>
+</svg>

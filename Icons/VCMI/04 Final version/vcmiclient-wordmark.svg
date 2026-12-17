@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2048" height="2048" viewBox="0 0 33.866667 33.866667">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1b8"/>
+      <stop offset="0.52" stop-color="#e3bd75"/>
+      <stop offset="1" stop-color="#bb7e2c"/>
+    </linearGradient>
+    <g id="letters">
+      <path d="m 21.575135,153.94476 h 23.44675 v 26.79629 h 10.048608 v 40.19443 l 6.616247,-0.0246 0.08282,-40.16979 H 71.818167 V 153.9448 h 23.446751 v 33.49536 H 81.866779 v 40.19443 H 68.468636 v 26.79629 H 48.371421 V 227.63455 H 34.973278 V 187.44012 H 21.575135 Z"/>
+      <path d="m 125.41074,170.69244 h 13.39815 v -16.74768 h 63.64118 v 16.74768 h 13.39814 v 16.74768 h -23.44675 v -13.39814 h -43.54397 v 60.29164 h 43.54397 v -13.39814 h 23.44675 v 20.09721 h -13.39814 v 13.39815 h -60.29165 v -13.39815 h -16.74768 v -70.34025 Z"/>
+      <path d="m 242.6445,153.94476 h 33.49535 v 26.79629 H 289.538 v 26.79629 h 20.09721 v -26.79629 h 13.39815 v -26.79629 h 33.49535 l -0.44464,99.06637 h -19.9543 l 0.30173,-65.57101 h -6.69907 v 26.79629 h -13.39815 v 26.79628 h -33.49535 v -26.79628 h -13.39815 v -26.79629 h -6.69907 v 66.99072 H 242.6445 Z"/>
+      <path d="m 386.67454,153.94476 h 23.44675 v 100.48608 h -23.44675 Z"/>
+    </g>
+  </defs>
+  <g transform="matrix(0.07899105,0,0,0.07899105,-0.64590914,0.80432555)"
+     stroke-linecap="square" stroke-linejoin="miter">
+    <use xlink:href="#letters" fill="none" stroke="#282828" stroke-width="15.9015"/>
+    <use xlink:href="#letters" fill="url(#gold)" stroke="none"/>
+  </g>
+</svg>
