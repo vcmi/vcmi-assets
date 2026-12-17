@@ -9,9 +9,18 @@ The following prompt was used:
 game icon showing a medieval shield, azure blue medieval heater shield showing a golden heraldic lion with a silver border with rivets, white background, trending on ArtStation, simple background, 3d render, icon for a fantasy game
 ```
 
-The resulting image has then been upscaled and edited using GIMP and Inkscape. To ensure that the brown and white quadrants are aligned to the pixel grid, the quadrants have been selected using the 16px version of the icon.
+The resulting image was upscaled and edited using GIMP and Inkscape. The shield was later repaired at high resolution to remove damaged edges and inconsistent details while preserving the original design. The VCMI wordmark was rebuilt as vector artwork.
 
-To ensure that the VCMI text is aligned to the pixel grid, separate .svg files have been created for various resolutions.
+The current editable sources are stored in `04 Final version`:
+
+* `vcmiclient-shield.2048x2048.png` - repaired high-resolution shield
+* `vcmiclient-wordmark.svg` - vector VCMI wordmark
+* `vcmiclient-logo-source.svg` - editable composition referencing the two files above
+* `vcmiclient.svg` - self-contained final logo for distribution
+
+Canonical PNG exports from 16x16 through 2048x2048 are kept alongside the sources. The small exports are generated and reviewed separately to keep the logo readable at application-icon sizes.
+
+The numbered PNG files and the XCF files document the original 2023 design process. They are retained as project history, but are no longer the source of the current production logo.
 
 The .ico file has been created in GIMP by opening the various icon sizes as layers and exporting the file.
 
@@ -23,13 +32,12 @@ icnsutil c -f vcmi.icns vcmiclient.16x16.png vcmiclient.32x32.png vcmiclient.48x
 
 ## List of icon assets used by VCMI
 * android/vcmi-app/src/main/res/mipmap-{m,h,xh,xxh,xxxh}dpi/ic_launcher.png
-* client/icons/vcmiclient.{res}x{res}.png
-* client/icons/vcmiclient.svg
-* client/ios/Images.xcassets/AppIcon.appiconset/Icon-App-{res}x{res}@{scale_factor}x.png
-* client/ios/vcmi_logo.png
-* client/vcmi.ico
+* clientapp/icons/vcmiclient.{res}x{res}.png
+* clientapp/icons/vcmiclient.svg
+* clientapp/ios/Images.xcassets/AppIcon.appiconset/Icon-App-{res}x{res}@{scale_factor}x.png
+* clientapp/ios/vcmi_logo.png
+* clientapp/icons/vcmi.ico
 * launcher/icons/menu-game.png
 * launcher/VCMI_launcher.ico
-* mapeditor/icons/menu-game.png
-* Mods/vcmi/Sprites/mapFormatIcons/vcmi1.png
+* Mods/vcmi/Content/Sprites{,2x,3x,4x}/mapFormatIcons/vcmi1.png
 * osx/vcmi.icns
